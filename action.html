@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Changing content</title>
+</head>
+<body>
+    <h1 id="fheading">The heading say's Welcome to the Page</h1>
+    <hr>
+    <p class="fpara">this is the first paragraph</p>
+    <p class="fpara">this is the first paragraph</p>
+    <hr>
+    <ul>
+        <li class="brands">tata</li>
+        <li class="brands">vinfast</li>
+        <li class="brands">susuki</li>
+    </ul>
+    <hr>
+    <button onclick="changecontent()">
+        Change the Content
+    </button>
+
+    <script>
+        function changecontent(){
+
+            // using the id 
+            document.getElementById("fheading").innerHTML="The contents get changed";
+
+            //using the class
+            document.getElementsByClassName("fpara")[0].innerHTML="the paragraph get changed by class "; 
+            document.getElementsByClassName("fpara")[1].innerHTML="the paragraph get changed by class "; 
+
+            // using the tagname 
+        }
+    </script>
+</body>
+</html>

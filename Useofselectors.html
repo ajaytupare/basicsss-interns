@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change the Content(text)</title>
+</head>
+<body>
+    
+    <!-- using the id selctor  -->
+        <h1 id="heading">Welcome to the page </h1>
+        <hr>
+
+    <!-- using the class selector -->
+        <p class="para">the first  original para</p>
+        <p class="para">the second original para</p>
+        <hr>
+
+    <!-- using the tag selector  -->
+        <h2>the tag selector original text</h2>
+        <h2>the tag selector original text</h2>
+        <hr>
+
+    <!-- using the queryselector -->
+        <h3 class="query">first original text</h3>
+        <h3 class="query">first original text</h3>
+        <hr>
+
+    <!-- using the queryselectorall -->
+        <ul>
+            <li class="brands">tata</li>
+            <li class="brands">susuki</li>
+            <li class="brands">vinfast</li>
+        </ul>
+        <hr>
+
+    <!-- creating the button -->
+        <button onclick="changetext()">
+            Change it
+        </button>
+
+    <script>
+        function changetext(){
+
+            // id
+            document.getElementById("heading").innerHTML = "the heading get changed";
+
+            // class
+            document.getElementsByClassName("para")[0].innerHTML = "first para get changed";
+            document.getElementsByClassName("para")[1].innerHTML = "second para get changed";
+
+            // tag
+            document.getElementsByTagName("h2")[0].innerHTML = "the first h3 get changed ";
+            document.getElementsByTagName("h2")[1].innerHTML = "the second h3 get changed ";
+
+            // queryselector
+            document.querySelector(".query").innerHTML ="only the first match will change ";
+
+            // queryselectorall
+            let brands = document.querySelectorAll(".brands");
+            brands[0].innerHTML = "toyota";
+            brands[1].innerHTML = "Tesla";
+            brands[2].innerHTML = "BYD";
+        }
+    </script>
+</body>
+</html>
